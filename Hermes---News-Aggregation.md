@@ -10,5 +10,5 @@ How we can collect and analyze news in terms of relevance, social media receptio
 ## How could it be used?
 As a tool that can give good measure of public perception of GP external comms.
 
-## Who is the techlab project aimed at [unit, person, function, campaign, target]?
+## Who is the techlab project aimed at?
 Comms primarily, but anyone who wants to keep in touch with current GP related news.
