@@ -11,3 +11,6 @@ News Feeds
 
 Twitter Feed
 * https://queryfeed.net/twitter?q=%40greenpeace&title-type=user-name-both&order-by=recent&geocode=
+
+News API 
+* https://newsapi.org/ 
