@@ -10,4 +10,4 @@ News Feeds
 * http://www.spiegel.de/international/index.rss
 
 Twitter Feed
-https://queryfeed.net/twitter?q=%40greenpeace&title-type=user-name-both&order-by=recent&geocode=
+* https://queryfeed.net/twitter?q=%40greenpeace&title-type=user-name-both&order-by=recent&geocode=
